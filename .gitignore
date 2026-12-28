@@ -61,3 +61,13 @@
 ### Custom
 /vendor-bin/box/vendor/
 /.idea/
+
+### Agentic
+/.agents/
+/.agent/
+/AGENTS.md
+/GEMINI.md
+/docs/incoming_agent_requests/
+/docs/outgoing_agent_requests/
+/docs/receipts/
+
